@@ -1,0 +1,5 @@
+torch>=2.0
+# optional: notebook, plots and tests
+matplotlib
+jupyter
+pytest

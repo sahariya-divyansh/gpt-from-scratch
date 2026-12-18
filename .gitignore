@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# checkpoints are ~7-40 MB; retrain or download them instead of committing
+out/
+*.pt
