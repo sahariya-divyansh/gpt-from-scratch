@@ -1,0 +1,7 @@
+bigram lookup table                                params   4,225  train 2.4581  val 2.4892  (5s)
++ embeddings, positions, one self-attention head   params   7,553  train 2.3946  val 2.4133  (10s)
+multi-head attention (4 heads x 8 dims)            params   7,553  train 2.2555  val 2.2808  (18s)
++ feed-forward layer                               params   8,609  train 2.2161  val 2.2496  (18s)
+3 blocks + residual connections + projections      params  41,921  train 1.9912  val 2.0682  (50s)
++ LayerNorm (pre-norm)                             params  42,369  train 1.9755  val 2.0637  (53s)
+wrote results/ablation.json
