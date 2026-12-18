@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install pytest
+      - run: pytest -q
+      - name: Train the tiny preset for a few steps and sample from it
+        run: |
+          python gpt.py --preset tiny --max_iters 50 --eval_interval 25 --eval_iters 5 --out_dir out
+          python sample.py --ckpt out/ckpt.pt --chars 200
