@@ -1,0 +1,63 @@
+device: cpu
+vocab size: 65, train tokens: 1,003,854, val tokens: 111,540
+model: 1.83M parameters
+{"batch_size": 32, "block_size": 128, "max_iters": 5000, "eval_interval": 250, "eval_iters": 100, "learning_rate": 0.001, "n_embd": 192, "n_head": 6, "n_layer": 4, "dropout": 0.1, "vocab_size": 65}
+step     0: train loss 4.2268, val loss 4.2257  (14s)
+step   250: train loss 2.1677, val loss 2.2109  (128s)
+step   500: train loss 1.7366, val loss 1.8813  (371s)
+step   750: train loss 1.6112, val loss 1.7737  (459s)
+step  1000: train loss 1.5401, val loss 1.7048  (547s)
+step  1250: train loss 1.4774, val loss 1.6643  (638s)
+step  1500: train loss 1.4415, val loss 1.6440  (733s)
+step  1750: train loss 1.4100, val loss 1.6131  (822s)
+step  2000: train loss 1.3822, val loss 1.5741  (920s)
+step  2250: train loss 1.3664, val loss 1.5680  (1013s)
+step  2500: train loss 1.3496, val loss 1.5711  (1113s)
+step  2750: train loss 1.3355, val loss 1.5467  (1215s)
+step  3000: train loss 1.3236, val loss 1.5411  (1326s)
+step  3250: train loss 1.3078, val loss 1.5393  (1425s)
+step  3500: train loss 1.2981, val loss 1.5351  (1526s)
+step  3750: train loss 1.2832, val loss 1.5070  (1616s)
+step  4000: train loss 1.2752, val loss 1.5117  (1710s)
+step  4250: train loss 1.2665, val loss 1.5074  (1818s)
+step  4500: train loss 1.2572, val loss 1.5233  (1913s)
+step  4750: train loss 1.2501, val loss 1.5018  (2007s)
+step  5000: train loss 1.2452, val loss 1.5169  (2104s)
+saved checkpoint to out/ckpt.pt
+------------------------------------------------------------
+
+
+ESCALUS:
+Anon.
+
+KING RICHARD III:
+The vows are ready, like many knees of even gentleman:
+Reign upon her next of right, I hid
+dozen the cure of some luch a prison
+Made time grace maid here fly the queen worsei,
+and summistressing tinger when your fearful cours,
+Where is no profess not effence, promptivote,
+To the chief and life, and auver himself,
+When he hath done and refused his lile grave
+Suppose of this gentleworld thy business, about o' Lo,
+Mine eye and fled thee beso, and see it, he's gone:
+Yea, we thou have standed put this day ead:
+Come on, your state, my cousin,--
+
+Canst two be kind to the through Citizen:
+Why, I live thou debase
+Whom any men is humour suffer'd up with Menturulous,
+When ho.
+
+ESCALUS:
+She hath, and, not tell him o's so, I
+doubt might a true no much on my brother's tabling heavy;
+For that light it discovers.
+
+First Senator:
+For one, shall he do?
+
+First Murderer:
+Courage here past in flocks; there are redemptione?
+Madam, good them king! our limitations
+Fear to Be
